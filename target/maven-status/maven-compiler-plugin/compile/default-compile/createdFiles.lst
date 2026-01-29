@@ -1,0 +1,9 @@
+com\example\inventory\product\ProductRepository.class
+com\example\inventory\product\ProductController.class
+com\example\inventory\common\GlobalExceptionHandler.class
+com\example\inventory\product\Product.class
+com\example\inventory\common\NotFoundException.class
+com\example\inventory\product\Category.class
+com\example\inventory\common\BadRequestException.class
+com\example\inventory\product\ProductService.class
+com\example\inventory\InventoryApiApplication.class
